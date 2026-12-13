@@ -65,13 +65,15 @@
   footer{margin-top:26px;font-size:12px;color:var(--muted);text-align:center;line-height:1.8;}
   footer a{color:var(--teal-bright);}
   @media (max-width:640px){.wrap{padding:14px 10px 32px}.card{padding:14px 14px;margin-bottom:12px}h1{font-size:21px}.sub{font-size:13px}}
-</style></head><body>
+</style><style>.tcmc-help>summary{cursor:pointer;font-size:.92rem;font-weight:600;line-height:1.4;padding:6px 0;list-style:none}.tcmc-help>summary::-webkit-details-marker{display:none}.tcmc-help>summary::after{content:" ▾"}.tcmc-help[open]>summary::after{content:" ▴"}.tcmc-help:not([open])>:not(summary){display:none}.tcmc-help>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}</style></head><body>
 <div class="wrap">
   <header>
     <div class="eyebrow">TCMC · 調式 Modes</div>
     <h1>調式綜合測驗 · 旋律換音,換調式<span class="en">Mode Change Quiz</span></h1>
     <div class="fact">10 題 · 不限時 · 每題都有回饋</div>
-    <div class="sub">測驗目的:在同一個主音上聽出調式色彩的改變,訓練相對聽力;聽的是調式,不是調性。本測驗採同主音設計:前段建立主音後,後段請用同一個主音判斷調式;同一組音改用其他主音解釋不算。例如:Ionian 的 fa 升高半音就是 Lydian,不能把它算成 G 調性的 Ionian。<br>每題同一旋律骨架分前段、後段各播一遍,後段照調式換幾個音、也可能不變;分別選出前段與後段的調式(可以相同),兩個都選對才算這題答對。初級在播放前給主音和弦提示,高級不給;不限時,每題都可以不限次重聽。</div>
+    <details class="tcmc-help"><summary>說明：測驗目的 / About the quiz</summary>
+<div class="sub">測驗目的:在同一個主音上聽出調式色彩的改變,訓練相對聽力;聽的是調式,不是調性。本測驗採同主音設計:前段建立主音後,後段請用同一個主音判斷調式;同一組音改用其他主音解釋不算。例如:Ionian 的 fa 升高半音就是 Lydian,不能把它算成 G 調性的 Ionian。<br>每題同一旋律骨架分前段、後段各播一遍,後段照調式換幾個音、也可能不變;分別選出前段與後段的調式(可以相同),兩個都選對才算這題答對。初級在播放前給主音和弦提示,高級不給;不限時,每題都可以不限次重聽。</div>
+</details>
   </header>
   <div class="card" id="hint">⚠ 如果按鈕沒反應:請用網址在 Safari / LINE 瀏覽器開啟,不要用檔案預覽。若沒聲音,請關閉手機靜音鍵、調大音量。</div>
   <div class="card">
@@ -82,11 +84,13 @@
     </div>
     <div class="cap">示意:同一旋律骨架,fa 升高半音,Ionian 變 Lydian(金色為改變的音)</div>
   </div>
-  <div class="card">
+  <details class="tcmc-help"><summary>說明：聽法提示 / How to listen</summary>
+<div class="card">
     <h2>聽法提示 How to Listen</h2>
     <div class="note" style="margin-bottom:10px"><b>聽法提示 How to Listen</b>用首調聽:先分出大調系列還是小調系列,兩邊都聽升四、降七。大調系列:fa 升高半音(fa→fi)就是 Lydian 利底安;ti 降低半音(ti→te)就是 Mixolydian 米索利底安;都沒有變,就是大調 Ionian。小調系列:fa 升高半音(fa→fi)就是 Dorian 多里安;ti 降低半音(ti→te)就是 Phrygian 弗里吉安;ti 降、mi 也降(ti→te、mi→me)就是 Locrian 洛克里安;都沒有變,就是自然小調 Aeolian。另外,sol 升高半音(sol→si)是和聲小調,fa 和 sol 都升(fa→fi、sol→si)是旋律小調。<br><span style="color:var(--muted);font-size:12.5px">Hear it in movable do: first tell the major family from the minor family, then listen for the raised 4th and lowered 7th on both sides. Major side: fa raised a half step (fa→fi) is Lydian, ti lowered (ti→te) is Mixolydian, no change is Ionian. Minor side: fa raised (fa→fi) is Dorian, ti lowered (ti→te) is Phrygian, ti and mi both lowered (ti→te, mi→me) is Locrian, no change is Aeolian. Also, sol raised (sol→si) is harmonic minor, and fa and sol both raised (fa→fi, sol→si) is melodic minor.</span></div>
     <div class="note" style="margin-bottom:10px"><b>即興為什麼好用 Why It Works for Improv</b>即興時這個聽法直接有用:在和聲背景裡聽到特徵音,就知道當下是哪個調式的色彩,可以把那個音當目標音來強調;反過來,想換色彩只要改那一個音,大調和弦上升四就亮成 Lydian、降七就鬆成 Mixolydian;小調和弦上升四是 Dorian 的開朗,降七是 Phrygian 的緊張。聽特徵音,比背音階形狀快得多。<br><span style="color:var(--muted);font-size:12.5px">For improvisation this pays off right away: catch the characteristic note inside the harmony and you know which mode's color you are in, so you can land on it as a target note. To change the color, change just that one note: raise the 4th over a major chord for bright Lydian, lower the 7th for loose Mixolydian; raise the 4th over a minor chord for open Dorian, lower the 7th for tense Phrygian. Hearing the characteristic note is much faster than memorizing scale shapes.</span></div>
   </div>
+</details>
   <div class="card">
     <h2>設定與成績</h2>
     <div class="cap grp" style="margin-top:0">級別</div>
@@ -104,10 +108,12 @@
     <div class="rtext" id="summaryText"></div>
     <div class="controls"><button type="button" class="btn secb" id="reset2">全部重來</button></div>
   </div>
-  <div class="card">
+  <details class="tcmc-help"><summary>說明：測驗範圍 / Quiz scope</summary>
+<div class="card">
     <h2>說明</h2>
     <div class="note"><b>測驗範圍</b>10 題,每輪重新出題:同樣的調式配對,換不同旋律、打亂順序;按「全部重來」或重新整理都會換一輪新題。本單元定位在整套教材最後,作調式綜合測驗。每題答對有小獎勵,答錯有鼓勵與聽辨提示;10 題核對後給總講評。音色為合成音;譜例的唱名依同主音 do 與母大調首調雙列對照,金色是改變的音。重新整理頁面會清掉作答紀錄。</div>
   </div>
+</details>
   <footer>
     <span>調式綜合測驗 · 旋律換音,換調式 Mode Change Quiz</span><br>
     <span>台灣合唱音樂中心 TCMC 製作 · © 2026 朱元雷 Ray Chu · <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" style="color:inherit">CC BY-NC 4.0</a></span><br>
